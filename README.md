@@ -1,10 +1,11 @@
 # SmartHire AI Mock Interview Agent
 
-A text-based Python application that conducts technical mock interviews and uses a locally running Llama 3 model through Ollama to evaluate answers.
+A Web-based Python application that conducts technical mock interviews and uses a locally running Llama 3 model through Ollama to evaluate answers.
 
 ## Features
 
 - Full interview mode
+- Uses streamlit web interface
 - Topic-wise interview mode
 - LLM-generated answer evaluation and feedback
 - Score extraction and average score calculation
@@ -17,6 +18,7 @@ A text-based Python application that conducts technical mock interviews and uses
 - Ollama
 - Llama 3
 - Requests
+- Streamlit
 
 ## Setup
 
@@ -25,7 +27,7 @@ A text-based Python application that conducts technical mock interviews and uses
 3. Download the model:
 
    ```bash
-   ollama pull llama3
+   ollama pull llama3.2:1b
    ```
 
 4. Install the Python dependency:
@@ -37,7 +39,7 @@ A text-based Python application that conducts technical mock interviews and uses
 5. Start Ollama, then run:
 
    ```bash
-   python main.py
+   python app2.py
    ```
 
 ## Project structure
@@ -45,6 +47,7 @@ A text-based Python application that conducts technical mock interviews and uses
 ```text
 SmartHire_AI_Mock_Interview_Agent/
 ├── main.py
+├── app2.py
 ├── llm_engine.py
 ├── interview_agent.py
 ├── report_generator.py
